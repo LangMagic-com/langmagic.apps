@@ -1,3 +1,3 @@
-# CorpChat desktop
+# Langmagic desktop
 
-Installers of the CorpChat desktop app: see Releases.
+Installers of the Langmagic desktop app: see Releases.
